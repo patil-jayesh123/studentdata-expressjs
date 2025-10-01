@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome - Student Dashboard</title>
+  <%- include('header.ejs') %>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .welcome-section {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .welcome-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Welcome Section -->
+  <div class="welcome-section">
+    <div class="welcome-card">
+      <h1 class="display-4 fw-bold">👋 Welcome to Student Dashboard</h1>
+      <p class="lead mt-3">Manage students, track progress, and explore features with ease.</p>
+      <a href="#" class="btn btn-light btn-lg mt-4 shadow">Get Started</a>
+    </div>
+  </div>
+</body>
+<%- include('footer.ejs') %>
+</html>
